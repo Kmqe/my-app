@@ -16,7 +16,7 @@ export default function RootLayout({ children }) {
         <nav>
           <ul>
             <Link href={"/"}>Home</Link>
-            <Link href={"/articles"}>Article</Link>
+            <Link href={"/articles"}>Articles</Link>
             <Link href={"/posts"}>Posts</Link>
           </ul>
         </nav>
